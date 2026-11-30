@@ -1,0 +1,187 @@
+*{
+	margin:0;
+	padding:0;
+    border:0;
+    cursor: none; /* none; */
+    -webkit-user-select: none;  /* Chrome all / Safari all */
+    -moz-user-select: none;     /* Firefox all */
+    -ms-user-select: none;      /* IE 10+ */
+    user-select: none;          /* Likely future */  
+}
+
+@font-face {
+    font-family: customFont;
+    src: url(../media/NeutraDisp-Bold.otf);
+}
+
+html{
+	background: black;
+    overflow: hidden;
+    height: 100%;
+}
+
+body{
+	font: 12px/1.0 customFont; /* Arial, Helvetica, sans-serif; */
+    color: #fff;
+    height: 100%;
+    overflow: hidden;
+}
+
+
+.debug {
+    border: 1px solid red;
+}
+
+.debug2 {
+    border: 1px solid yellow;
+}
+
+.pagina {
+    position: absolute;
+    top: 0; left: 0; bottom: 0; right: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.bloque {
+    overflow: hidden;
+    margin: auto;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+.centrado {
+    top: 50%;
+    left: 50%;
+    text-align: center;
+}
+
+.fullscreen {
+    width: 100%;
+    height: 100%;
+}
+
+.videoFit {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+a, a:visited, a:hover{
+	color:#fff;
+	text-decoration: none;
+}
+
+.tecla {
+    background: white;
+    color: darkblue;
+    display: inline-block;
+    width: 75px; height: 50px;
+    text-align: left;
+    padding-left: 5px;
+    text-transform: capitalize;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin-bottom: 15px
+}
+
+.button {
+    display: inline-block;
+    background: gray;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.oculto {
+    visibility: hidden;
+}
+
+.cuenta {
+    font-size: 1000%;
+}
+
+.dialogo {
+    background: darkblue;
+    border: 5px solid blue;
+    border-radius: 10px;
+    width: 40%;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.dialogo#gol {
+    background: green;
+    border: 5px solid lightgreen;
+}
+.dialogo#fallo {
+    background: darkred;
+    border: 5px solid red;
+}
+
+
+
+#juego {
+    border: 1px solid dimgrey;
+	/*
+    border: 3px solid blue;
+    background-color: dimgrey;
+	*/
+}
+
+/*
+#diana {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px; 
+    border: 10px solid red;
+    background: white;
+}
+#diana.fallo {
+    box-shadow: inset 10000px 0 0 rgba(255, 0, 0, 0.5);
+}
+#diana.gol {
+    box-shadow: inset 10000px 0 0 rgba(0 , 255, 0, 0.5);
+}
+/*/
+
+#diana,#balon,#fallo {
+    width: 150px;
+    height: 150px;
+}
+#balon {
+    width: 150px;
+    height: 150px;
+}
+#puntos {
+    text-align: right;
+}
+
+
+#score div {
+    font-size: 24px;
+}
+#score #p1 {
+    top: 40%;
+}
+#score #p2 {
+    top: 60%;
+}
+#score #p3 {
+    top: 80%;
+}
+
+.configurando {
+    border: 15px solid red  !important;
+    background-color: darkred  !important;
+}
+#configTouch {
+    width: 20px;
+    height: 20px;
+    border: 2px solid white;
+    border-radius: 20px;
+    background: black;
+    overflow: visible;
+}

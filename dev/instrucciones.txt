@@ -1,0 +1,50 @@
+Rafa Nada : Futbol : RadarTouch
+================================
+
+Archivo de configuracion en data/config.json
+
+Incluye la calibración (que se modifica desde dentro del juego)
+
+
+
+Operativa:
+-----------
+4 areas independientes.
+Al recibir impacto de balon, comienza el juego (tiempo definido en la configuración "tiempoJuego")
+Tras cada impacto, sumará como "intento fallido" o como "acierto".
+La diana cambiará de posición.
+(quedará fija hasta que se reciba otro impacto de balón)
+Al terminar el tiempo, se muestra el total de acierto y de intentos.
+
+Solo se atiende al touch cuando se inicia (se ignora la salida del area, o arrastre dentro de ella)
+Para evitar falsos touchs, se ignoran todos los que ocurran hasta 2 segundos despues.
+(Tambien se ignorar todos los touchs que no entrén dentro del area calibrada)
+
+Se pueden simular los touchs, con el raton.
+
+
+Calibración:
+-------------
+Espacio = entra/sale del modo calibración.
+Numeros 1,2,3,4 = selecciona el area de juego a calibrar.
+Cursores = mueve el area de juego (posición)
+Cursores+Ctrl = escala el area de juego (tamaño)
+Shift = amplica el incremento a 10.
+Letras a,d,w,s = almacena los bordes (izquierdo, derecho,  superior, inferior) segun posicion detectada de TouchRadar
+
+Secuencia de calibración:
+seleccionar un area de juego (1)
+mover y escalar hasta situarlo correctamente en la pantalla.
+hacer un touch en la esquina superior izquierda con el RadarTouch
+pulsar a, w (se almacena la coordenada de RadarTouch para ese lateral izquierdo y borde superior)
+hacer un touch en la esquina inferior derecha con el RadarTouch
+pulsar d, s (se almacena la coordenada de RadarTouch para ese lateral derecho y borde inferior)
+seleccionar otro area de juego y repetir.
+
+
+Conxexión a RadarTouch:
+------------------------
+El juego inicia servidor (socket) en el puerto 3333 (tal como requiere RadarTouch)
+Será necesario comprobar que el RadarTouch y el PC están en la misma red.
+RadarTouch tiene configurada un IP fija donde enviar los pulsos.
+o bien asignar esa IP al PC, o configurar el RadarTouch.

@@ -1,0 +1,25 @@
+{
+  "name": "nw-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "single-instance": true,
+  "author": "Fernans",
+  "window": {
+    "toolbar": false,
+    "width": 864,
+    "height": 240,
+    "position": "center",
+    "fullscreen": false,
+    "frame": false,
+    "__kiosk": true
+  },
+  "license": "ISC",
+  "dependencies": {
+    "my-local-ip": "^1.0.0",
+    "tuio-nw": "^1.0.1"
+  }
+}

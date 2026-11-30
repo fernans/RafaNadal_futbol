@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="./css/styles.css">
+
+</head>
+<body>
+    <!-- JUEGO -->
+    <div class="bloque" id="juego" style="width: 500px; height:500px; left:300px; top: 300px">
+        <audio id="audio_espera" src="media/espera.wav" loop="true"></audio>
+        <audio id="audio_init" src="media/init.wav"></audio>
+        <audio id="audio_gol" src="media/gol.wav"></audio>
+        <audio id="audio_fallo" src="media/fallo.wav"></audio>
+        <audio id="audio_onda" src="media/ONDA.wav"></audio>
+        <audio id="audio_diana" src="media/OBJetivomoveiendo.wav" loop="true"></audio>
+        <audio id="audio_enhorabuena" src="media/ENHORABUENA.wav"></audio>
+        <audio id="audio_score" src="media/SCORE.wav"></audio>
+        <div id="puntos" class="bloque" style="left: 75%; top:5%; width: 50%;">
+            puntos
+        </div>
+        <div id="tiempo" class="bloque" style="left: 25%; top:5%; width: 50%;">
+            tiempo
+        </div>
+        <div id="diana" class="bloque" style="left: 50%; top: 20%;">
+            <video class="videoFit"  src="media/OBJETIVO.webm" loop="true" autoplay="true"></video>
+        </div>
+        <div id="fallo" class="bloque">
+            <video class="videoFit"  src="media/FALLO.webm"></video>
+        </div>
+        <div id="balon" class="bloque" style="left: 50%; top: 20%;">
+            <video class="videoFit"  src="media/ONDA.webm"></video>
+        </div>
+        <div id="gol" class="pagina">
+            <video class="videoFit" src="media/GOAL.webm"></video>
+        </div>
+        <div id="empezar" class="pagina">
+            <video class="videoFit" src="media/PREVIOJUEGO.webm" loop="true" autoplay="true" ></video>
+        </div>
+        <div id="fin" class="pagina">
+            <video class="videoFit" src="media/ENHORABUENA.webm" ></video>
+        </div>
+        <div id="score" class="pagina">
+            <video class="videoFit" src="media/PUNTUACION.webm" ></video>
+            <div class="bloque centrado" id="p1"></div>
+            <div class="bloque centrado" id="p2"></div>
+            <div class="bloque centrado" id="p3"></div>
+        </div>
+    </div>
+    <div id="configTouch" class="bloque" style="z-index: 100; left: 50%; top: 50%;">
+       <br>x:0.5
+       <br>y:0.5</div>
+
+</body>
+    <script src="./js/jquery.min.js"></script>
+	<script src="./js/main.js"></script>
+</html>

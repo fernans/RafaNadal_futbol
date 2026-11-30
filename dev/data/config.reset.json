@@ -1,0 +1,57 @@
+{
+    "stageWidth": 1920,
+    "stageHeight": 1080,
+    "fullscreen": false,
+    "tiempoJuego": 60,
+    "juegos": [
+        {
+            "x": 10,
+            "y": 10,
+            "w": 300,
+            "h": 300,
+            "radar": {
+                "left": 0,
+                "right": 0.24,
+                "top": 0,
+                "bottom": 1
+            }
+        },
+        {
+            "x": 320,
+            "y": 10,
+            "w": 300,
+            "h": 300,
+            "radar": {
+                "left": 0.25,
+                "right": 0.49,
+                "top": 0,
+                "bottom": 1
+            }
+        },
+        {
+            "x": 10,
+            "y": 320,
+            "w": 300,
+            "h": 300,
+            "radar": {
+                "left": 0.5,
+                "right": 0.74,
+                "top": 0,
+                "bottom": 1
+            }
+        },
+        {
+            "x": 320,
+            "y": 320,
+            "w": 300,
+            "h": 300,
+            "radar": {
+                "left": 0.75,
+                "right": 1,
+                "top": 0,
+                "bottom": 1
+            }
+        }
+    ],
+    "debug": false
+}

@@ -1,0 +1,30 @@
+# Documentation and local reference material
+docs/
+material/
+refs/
+
+# Dependencies (reinstall with npm when needed)
+node_modules/
+
+# Reference copies / stale backups
+Copia de */
+Backup_old/
+
+# IDE and editor files
+.idea/
+.vscode/
+.settings/
+*.sublime-workspace
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+~$*
